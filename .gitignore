@@ -1,0 +1,15 @@
+# Ambiente virtual
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco local
+users.db
+
+# Arquivos de editor/OS
+.DS_Store
+Thumbs.db
+
